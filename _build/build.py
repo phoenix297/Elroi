@@ -48,7 +48,7 @@ def ver(path):
 
 # Public address of the site: change this when the custom domain is live
 SITE_URL = 'https://elroishipping.de/'
-LASTMOD = '2026-09-26'
+LASTMOD = __import__('datetime').date.today().isoformat()  # sitemap date = the day the site was last rebuilt
 FONTS_URL = 'assets/fonts.css?v=' + ver('assets/fonts.css')
 FONT_FR = next(f for f in os.listdir(os.path.join(OUT, 'assets/fonts')) if f.startswith('fraunces-normal-latin-') and '-ext-' not in f)
 FONT_IN = next(f for f in os.listdir(os.path.join(OUT, 'assets/fonts')) if f.startswith('inter-normal-latin-') and '-ext-' not in f)
@@ -423,6 +423,29 @@ def write(name, title, desc, active, body, preloader=False, scripts='', extra_ld
 # HOME
 # =====================================================================
 
+# Real client feedback only, as (quote, "Name, Company") pairs. The section stays hidden while the list is empty.
+TESTIMONIALS = []
+_quotes = '\n'.join(
+    f'      <figure class="testimonial" data-reveal style="--d:{i}"><p>&ldquo;{q}&rdquo;</p><cite>{who}</cite></figure>'
+    for i, (q, who) in enumerate(TESTIMONIALS))
+TESTIMONIALS_SECTION = f'''<section class="dark has-photo">
+  {photo_bg("vanload", "center 45%")}
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <span class="num-label">(05)</span>
+        <span class="eyebrow">Testimonials</span>
+        <h2>What <em>clients say</em></h2>
+      </div>
+    </div>
+    <div class="testimonials">
+{_quotes}
+    </div>
+  </div>
+</section>
+''' if TESTIMONIALS else ''
+YARD_NUM = '06' if TESTIMONIALS else '05'
+
 home = f'''<section class="hero dark">
   <!-- Live background: the photo drifts slowly (Ken Burns). To use a real video instead,
        put an MP4 in assets/video/ and set data-video="assets/video/hero.mp4" below. -->
@@ -649,30 +672,12 @@ home = f'''<section class="hero dark">
     </div>
   </div>
 </section>
-
-<section class="dark has-photo">
-  {photo_bg("vanload", "center 45%")}
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <div>
-        <span class="num-label">(05)</span>
-        <span class="eyebrow">Testimonials</span>
-        <h2>What <em>clients say</em></h2>
-      </div>
-    </div>
-    <!-- Placeholder testimonials: replace the quotes and names with real client feedback. -->
-    <div class="testimonials">
-      <figure class="testimonial" data-reveal><p>&ldquo;Honest estimate, no surprises at the end. That's rare in freight.&rdquo;</p><cite>Client name, Company</cite></figure>
-      <figure class="testimonial" data-reveal style="--d:1"><p>&ldquo;They handled our Form M paperwork without us having to chase anyone.&rdquo;</p><cite>Client name, Company</cite></figure>
-    </div>
-  </div>
-</section>
-
+{TESTIMONIALS_SECTION}
 <section>
   <div class="container">
     <div class="section-head" data-reveal>
       <div>
-        <span class="num-label">(06)</span>
+        <span class="num-label">({YARD_NUM})</span>
         <span class="eyebrow">From the yard</span>
         <h2>Real cargo, <em>real photos</em></h2>
       </div>
