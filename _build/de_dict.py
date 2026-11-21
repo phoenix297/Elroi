@@ -101,7 +101,7 @@ DE = {
 "EL-ROI Shipping by Iyamah: a German freight forwarder in Essen with an office in Lagos. Over 20 years of honest estimates, fair pricing and clear communication.": "EL-ROI Shipping by Iyamah: eine deutsche Spedition in Essen mit Büro in Lagos. Über 20 Jahre ehrliche Kostenschätzungen, faire Preise und klare Kommunikation.",
 "Our story": "Unsere Geschichte",
 "20+ years of <em>honest freight forwarding</em>": "Über 20 Jahre <em>ehrliche Spedition</em>",
-"A German shipping company built on relationships: honest estimates, fair pricing and clear communication at every step.": "Ein deutsches Versandunternehmen, das auf Beziehungen baut: ehrliche Kostenschätzungen, faire Preise und klare Kommunikation bei jedem Schritt.",
+"A German shipping company built on relationships, known to many customers as Iyamah Shipping: honest estimates, fair pricing and clear communication at every step.": "Ein deutsches Versandunternehmen, das auf Beziehungen baut und vielen Kunden als Iyamah Shipping bekannt ist: ehrliche Kostenschätzungen, faire Preise und klare Kommunikation bei jedem Schritt.",
 "Who we are": "Wer wir sind",
 "A German shipping company <em>built on relationships</em>": "Ein deutsches Versandunternehmen, <em>das auf Beziehungen baut</em>",
 "We're a German-based shipping service, in operation for over 20 years, moving cargo directly from Germany to any part of the world.": "Wir sind ein Versanddienstleister mit Sitz in Deutschland und seit über 20 Jahren im Geschäft. Wir bringen Fracht direkt von Deutschland in jeden Teil der Welt.",
@@ -275,7 +275,7 @@ DE = {
 "What information do I need to book a shipment?": "Welche Angaben brauche ich für eine Buchung?",
 "Your full name, phone number, email, pickup location, destination, cargo type, cargo weight, number of packages, and preferred shipping method.": "Ihren vollständigen Namen, Telefonnummer, E-Mail, Abholort, Ziel, Frachtart, Frachtgewicht, Anzahl der Packstücke und die bevorzugte Versandart.",
 "Do you offer shipment tracking?": "Bieten Sie Sendungsverfolgung an?",
-"Shipment tracking is coming soon. In the meantime, our team will keep you updated directly on your shipment status.": "Die Sendungsverfolgung kommt bald. Bis dahin hält unser Team Sie direkt über den Status Ihrer Sendung auf dem Laufenden.",
+"Yes. Type your container, booking or B/L number into the Track a shipment box near the bottom of our pages and send it to us on WhatsApp. We reply with the latest status of your shipment.": "Ja. Geben Sie Ihre Container-, Buchungs- oder B/L-Nummer in das Feld „Sendung verfolgen“ unten auf unseren Seiten ein und senden Sie sie uns per WhatsApp. Wir antworten mit dem aktuellen Stand Ihrer Sendung.",
 "What documents are needed for special declarations?": "Welche Dokumente sind für Sondererklärungen nötig?",
 "Certain cargo, like vehicles, requires vehicle documentation and may need a Form M special declaration. We'll guide you through what's required for your shipment. See <a href=\"guide-form-m-nigeria.html\">What is Form M?</a>": "Bestimmte Fracht, etwa Fahrzeuge, benötigt Fahrzeugpapiere und eventuell eine Sondererklärung (Form M). Wir erklären Ihnen, was für Ihre Sendung nötig ist. Siehe <a href=\"guide-form-m-nigeria.html\">Was ist Form M? (Englisch)</a>",
 "Certain cargo, like vehicles, requires vehicle documentation and may need a Form M special declaration. We'll guide you through what's required for your shipment. See What is Form M?": "Bestimmte Fracht, etwa Fahrzeuge, benötigt Fahrzeugpapiere und eventuell eine Sondererklärung (Form M). Wir erklären Ihnen, was für Ihre Sendung nötig ist.",
@@ -333,7 +333,7 @@ DE = {
 "§ Send on WhatsApp": "§ Per WhatsApp senden",
 # ---- home ----
 "Shipping from Germany to Worldwide | EL-ROI Shipping by Iyamah, Essen": "Spedition Essen: Seefracht weltweit | EL-ROI Shipping by Iyamah",
-"Freight forwarder in Essen since 1999. Sea freight for cars, trucks, tractors, containers and machinery from Germany to Europe, Lagos and any part of the world. Honest quotes.": "Spedition in Essen seit 1999. Seefracht für Autos, Lkw, Traktoren, Container und Maschinen von Deutschland nach Europa, Lagos und in jeden Teil der Welt. Ehrliche Angebote.",
+"Freight forwarder in Essen since 1999, also known as Iyamah Shipping. Sea freight for cars, trucks, tractors, containers and machinery from Germany to Europe, Lagos and any part of the world.": "Spedition in Essen seit 1999, auch bekannt als Iyamah Shipping. Seefracht für Autos, Lkw, Traktoren, Container und Maschinen von Deutschland nach Europa, Lagos und in jeden Teil der Welt.",
 "Germany → Worldwide freight forwarding": "Spedition · Deutschland → Weltweit",
 "Your cargo,": "Ihre Fracht,",
 "moved with": "verschifft mit",
@@ -676,3 +676,8 @@ DE.update({
 })
 
 DE["Enter a weight to see how many 20ft containers it needs."] = "Geben Sie ein Gewicht ein, um zu sehen, wie viele 20-Fuß-Container es braucht."
+
+DE.update({
+'Is EL-ROI Shipping the same as Iyamah Shipping?': 'Ist EL-ROI Shipping dasselbe wie Iyamah Shipping?',
+'Yes. Many of our customers know us as Iyamah Shipping, after our founder, Iyamah. It is the same business: EL-ROI Shipping by Iyamah, with the same team, the same offices in Essen and Lagos, and the same phone number, +49 1521 9521826.': 'Ja. Viele unserer Kunden kennen uns als Iyamah Shipping, nach unserer Gründerin Iyamah. Es ist dasselbe Unternehmen: EL-ROI Shipping by Iyamah, mit demselben Team, denselben Büros in Essen und Lagos und derselben Telefonnummer, +49 1521 9521826.',
+})

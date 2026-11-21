@@ -209,7 +209,7 @@ BUSINESS_LD = {
 }
 SEO = {
     'index.html': ('Shipping from Germany to Worldwide | EL-ROI Shipping by Iyamah, Essen',
-                   'Freight forwarder in Essen since 1999. Sea freight for cars, trucks, tractors, containers and machinery from Germany to Europe, Lagos and any part of the world. Honest quotes.'),
+                   'Freight forwarder in Essen since 1999, also known as Iyamah Shipping. Sea freight for cars, trucks, tractors, containers and machinery from Germany to Europe, Lagos and any part of the world.'),
     'about.html': ('About Us: Freight Forwarder in Essen since 1999 | EL-ROI Shipping by Iyamah',
                    'EL-ROI Shipping by Iyamah: a German freight forwarder in Essen with an office in Lagos. Over 20 years of honest estimates, fair pricing and clear communication.'),
     'services.html': ('Car, Truck, Tractor & Container Shipping from Germany | EL-ROI Shipping by Iyamah',
@@ -715,7 +715,7 @@ write('index.html', 'Home | EL-ROI Shipping by Iyamah',
 # ABOUT
 # =====================================================================
 about = page_hero('About', 'Our story', '20+ years of <em>honest freight forwarding</em>',
-                  'A German shipping company built on relationships: honest estimates, fair pricing and clear communication at every step.',
+                  'A German shipping company built on relationships, known to many customers as Iyamah Shipping: honest estimates, fair pricing and clear communication at every step.',
                   'engines', 'center 40%', art=STACK3D) + f'''
 <section>
   <div class="container split">
@@ -1218,13 +1218,14 @@ write('blog.html', 'Guides', 'Guides', 'blog.html', blog, crumbs=[('Guides', 'bl
 # FAQ
 # =====================================================================
 FAQS = [
+    ('Is EL-ROI Shipping the same as Iyamah Shipping?', 'Yes. Many of our customers know us as Iyamah Shipping, after our founder, Iyamah. It is the same business: EL-ROI Shipping by Iyamah, with the same team, the same offices in Essen and Lagos, and the same phone number, +49 1521 9521826.'),
     ('Do you only ship to Nigeria?', 'No. We ship from Germany to any part of the world by sea freight. Our major routes are to Belgium, Austria and Holland, and we have our own office in Lagos, Nigeria.'),
     ('Can you ship a car from Germany to Nigeria?', 'Yes. Cars, vans, trucks and tractors are some of the most common things we ship. See our <a href="guide-ship-car-germany-to-nigeria.html">step-by-step guide to shipping a car to Nigeria</a>.'),
     ('What container sizes do you use?', '20ft and 40ft containers, including 40ft high cube. See <a href="guide-20ft-vs-40ft-container.html">20ft vs 40ft containers</a> to find the right size.'),
     ('How long does shipping take?', 'Delivery time depends on the destination country, but on average it takes around two weeks after your container is loaded onto the ship.'),
     ('What cargo types do you handle?', 'We handle general cargo, containers, vehicles, fragile goods, oversized and heavy cargo, machinery and equipment, and documents.'),
     ('What information do I need to book a shipment?', 'Your full name, phone number, email, pickup location, destination, cargo type, cargo weight, number of packages, and preferred shipping method.'),
-    ('Do you offer shipment tracking?', 'Shipment tracking is coming soon. In the meantime, our team will keep you updated directly on your shipment status.'),
+    ('Do you offer shipment tracking?', 'Yes. Type your container, booking or B/L number into the Track a shipment box near the bottom of our pages and send it to us on WhatsApp. We reply with the latest status of your shipment.'),
     ('What documents are needed for special declarations?', "Certain cargo, like vehicles, requires vehicle documentation and may need a Form M special declaration. We'll guide you through what's required for your shipment. See <a href=\"guide-form-m-nigeria.html\">What is Form M?</a>"),
     ('Who pays customs duties and import taxes?', 'Customs duties, import taxes and port charges at the destination are paid by the receiver or importer. They are not included in our freight price unless we agree otherwise in writing.'),
     ('Is my cargo insured?', 'Our liability is limited by law, which can be less than the value of your cargo, so we recommend cargo insurance. We can arrange it on request.'),
