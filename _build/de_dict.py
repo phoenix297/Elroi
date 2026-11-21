@@ -679,5 +679,5 @@ DE["Enter a weight to see how many 20ft containers it needs."] = "Geben Sie ein 
 
 DE.update({
 'Is EL-ROI Shipping the same as Iyamah Shipping?': 'Ist EL-ROI Shipping dasselbe wie Iyamah Shipping?',
-'Yes. Many of our customers know us as Iyamah Shipping or NN Iyamah Shipping Services, after our founder, Iyamah. It is the same business: EL-ROI Shipping by Iyamah, with the same team, the same offices in Essen and Lagos, and the same phone number, +49 1521 9521826.': 'Ja. Viele unserer Kunden kennen uns als Iyamah Shipping oder NN Iyamah Shipping Services, nach unserer Gründerin Iyamah. Es ist dasselbe Unternehmen: EL-ROI Shipping by Iyamah, mit demselben Team, denselben Büros in Essen und Lagos und derselben Telefonnummer, +49 1521 9521826.',
+'Yes. Many of our customers know us as Iyamah Shipping, after our founder, Iyamah. It is her business: EL-ROI Shipping by Iyamah, with offices in Essen and Lagos. You can reach us on +49 1521 9521826.': 'Ja. Viele unserer Kunden kennen uns als Iyamah Shipping, nach unserer Gründerin Iyamah. Es ist ihr Unternehmen: EL-ROI Shipping by Iyamah, mit Büros in Essen und Lagos. Sie erreichen uns unter +49 1521 9521826.',
 })

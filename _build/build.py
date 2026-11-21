@@ -189,7 +189,7 @@ BUSINESS_LD = {
     '@type': 'LocalBusiness',
     '@id': SITE_URL + '#business',
     'name': 'EL-ROI Shipping by Iyamah',
-    'alternateName': ['EL-ROI Shipping Services', 'EL-ROI Shipping', 'Iyamah Shipping', 'NN Iyamah Shipping Services'],
+    'alternateName': ['EL-ROI Shipping Services', 'EL-ROI Shipping', 'Iyamah Shipping'],
     'founder': {'@type': 'Person', 'name': 'Iyamah'},
     'description': 'Freight forwarder in Essen, Germany since 1999. Sea freight for vehicles, trucks, tractors, 20ft and 40ft containers, machinery and general cargo from Germany to any part of the world, with major routes to Belgium, Austria and Holland and an office in Lagos, Nigeria.',
     'url': SITE_URL,
@@ -1218,7 +1218,7 @@ write('blog.html', 'Guides', 'Guides', 'blog.html', blog, crumbs=[('Guides', 'bl
 # FAQ
 # =====================================================================
 FAQS = [
-    ('Is EL-ROI Shipping the same as Iyamah Shipping?', 'Yes. Many of our customers know us as Iyamah Shipping or NN Iyamah Shipping Services, after our founder, Iyamah. It is the same business: EL-ROI Shipping by Iyamah, with the same team, the same offices in Essen and Lagos, and the same phone number, +49 1521 9521826.'),
+    ('Is EL-ROI Shipping the same as Iyamah Shipping?', 'Yes. Many of our customers know us as Iyamah Shipping, after our founder, Iyamah. It is her business: EL-ROI Shipping by Iyamah, with offices in Essen and Lagos. You can reach us on +49 1521 9521826.'),
     ('Do you only ship to Nigeria?', 'No. We ship from Germany to any part of the world by sea freight. Our major routes are to Belgium, Austria and Holland, and we have our own office in Lagos, Nigeria.'),
     ('Can you ship a car from Germany to Nigeria?', 'Yes. Cars, vans, trucks and tractors are some of the most common things we ship. See our <a href="guide-ship-car-germany-to-nigeria.html">step-by-step guide to shipping a car to Nigeria</a>.'),
     ('What container sizes do you use?', '20ft and 40ft containers, including 40ft high cube. See <a href="guide-20ft-vs-40ft-container.html">20ft vs 40ft containers</a> to find the right size.'),
