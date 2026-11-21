@@ -414,6 +414,7 @@ def write(name, title, desc, active, body, preloader=False, scripts='', extra_ld
         SITEMAP.append((page, name))
     html = head(title, desc, page, ld, noindex=(name == '404.html')) + pre + header(active, name) + '<main id="main">\n' + body + '</main>\n' + FOOTER.replace('<script src="' + JS_URL + '" defer></script>', scripts + '<script src="' + JS_URL + '" defer></script>')
     html = re.sub(r'<!--.*?-->\s*', '', html, flags=re.S)  # build notes stay in this file, not in the published pages
+    html = html.replace('href="index.html"', 'href="./"').replace('href="de/index.html"', 'href="de/"')  # one address per home page
     with open(os.path.join(OUT, name), 'w') as f:
         f.write(html)
     print('wrote', name)
@@ -1676,6 +1677,9 @@ RewriteRule ^(README\.md|\.gitignore)$ - [R=404,L]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://elroishipping.de%{REQUEST_URI} [R=301,L]
+# One address per home page: /index.html -> /, /de/index.html -> /de/
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>

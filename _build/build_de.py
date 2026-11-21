@@ -145,7 +145,7 @@ def build_page(path):
                 a['class'] = ['on']
 
     os.makedirs(os.path.join(OUT, 'de'), exist_ok=True)
-    out = str(soup)
+    out = str(soup).replace('href="../index.html"', 'href="../"').replace('href="index.html"', 'href="./"')
     if not out.lstrip().lower().startswith('<!doctype'):
         out = '<!DOCTYPE html>\n' + out
     open(os.path.join(OUT, 'de', name), 'w').write(out)
