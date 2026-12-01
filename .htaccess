@@ -6,6 +6,7 @@ ErrorDocument 404 /404.html
 RewriteEngine On
 # Build scripts, editor files and docs are not part of the site
 RewriteRule ^(_build|\.git)(/|$) - [R=404,L]
+RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
 RewriteRule ^(README\.md|\.gitignore)$ - [R=404,L]
 # One address: https, no www
 RewriteCond %{HTTPS} off [OR]
@@ -21,6 +22,12 @@ Header always set X-Content-Type-Options "nosniff"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Strict-Transport-Security "max-age=31536000"
+# Block other sites from framing these pages, plug-ins and <base> tricks; forms may only post here or to Formspree
+Header always set Content-Security-Policy "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self' https://formspree.io; upgrade-insecure-requests"
+# The site needs no camera, microphone, location or payment access
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+# Server software versions are nobody else's business
+Header always unset X-Powered-By
 </IfModule>
 
 # Assets carry a ?v= content hash, so they can be cached for a long time
